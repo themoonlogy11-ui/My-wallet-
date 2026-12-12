@@ -1,0 +1,6 @@
+{
+  "name": "My Crypto Wallet - Multi-Chain Custodial Platform",
+  "description": "Professional multi-chain custodial cryptocurrency wallet platform supporting Bitcoin, Ethereum, TRON, BNB Chain, USDT, and USDC with double-entry accounting ledger, secure deposits, withdrawals, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
